@@ -1,0 +1,8 @@
+@import "tailwindcss";
+#tasks::-webkit-scrollbar{
+  display: none;
+}
+
+#scroll::-webkit-scrollbar{
+  display: none;
+}
